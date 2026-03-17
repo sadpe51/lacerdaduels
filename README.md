@@ -10,7 +10,7 @@ local Players = game:GetService("Players")
 local player = Players.LocalPlayer
 
 local WHITELIST = {
-    "LipeLovesJesus",
+    "lilimau67",
     "souzaaazr7",
     "tong_ton66",
     "hacjdk9",
